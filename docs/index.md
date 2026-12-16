@@ -2,7 +2,7 @@
 
 This site hosts necessary irrigation values that our watering system follows. [About](https://github.com/redyau/irrigation)
 
-Last updated: ✅ `2026-12-16T00:31:21.803470`
+Last updated: ✅ `2026-12-16T15:39:45.862877`
 
 ---
 
@@ -29,9 +29,9 @@ Total amount of water needed: `11.21 mm`
 
 ## Today's values
 
-Today's forecast: `0.000 mm` rainfall, `8.000 °C` maximum temperature.
+Today's forecast: `0.000 mm` rainfall, `8.100 °C` maximum temperature.
 
-Total amount of water needed: `1.550 mm`
+Total amount of water needed: `1.551 mm`
 
 ### [Watering needed today](today.txt) - `0.000 mm`
 
