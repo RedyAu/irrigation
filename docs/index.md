@@ -2,7 +2,7 @@
 
 This site hosts necessary irrigation values that our watering system follows. [About](https://github.com/redyau/irrigation)
 
-Last updated: ✅ `2026-12-21T11:57:21.361587`
+Last updated: ✅ `2026-12-22T11:33:08.960211`
 
 ---
 
@@ -10,18 +10,18 @@ Last updated: ✅ `2026-12-21T11:57:21.361587`
 
 | Date | Temperature | Water needed | Rainfall | Watering needed |
 |-----|-----|-----|-----|-----|
-| 2026-12-14 | 7.600 °C | 1.548 mm | 0.1000 mm | 1.448 mm |
 | 2026-12-15 | 2.500 °C | 1.761 mm | 0.000 mm | 1.761 mm |
 | 2026-12-16 | 10.00 °C | 1.603 mm | 0.000 mm | 1.603 mm |
 | 2026-12-17 | 4.700 °C | 1.614 mm | 0.000 mm | 1.614 mm |
 | 2026-12-18 | 9.800 °C | 1.594 mm | 0.000 mm | 1.594 mm |
 | 2026-12-19 | 10.40 °C | 1.621 mm | 0.1000 mm | 1.521 mm |
-| 2026-12-20 | 13.00 °C | 1.810 mm | 0.1000 mm | 1.710 mm |
+| 2026-12-20 | 13.00 °C | 1.810 mm | 0.6000 mm | 1.210 mm |
+| 2026-12-21 | 11.40 °C | 1.680 mm | 2.100 mm | -0.3816 mm |
 
 
-Over the last week: `0.3000 mm` rainfall, `8.286 °C` average daily maximal temperature.
+Over the last week: `2.800 mm` rainfall, `8.829 °C` average daily maximal temperature.
 
-Total amount of water needed: `11.55 mm`
+Total amount of water needed: `11.68 mm`
 
 ### [Watering needed over the last week](lastweek.txt) - `0.000 mm`
 
@@ -29,9 +29,9 @@ Total amount of water needed: `11.55 mm`
 
 ## Today's values
 
-Today's forecast: `1.390 mm` rainfall, `12.30 °C` maximum temperature.
+Today's forecast: `10.79 mm` rainfall, `9.100 °C` maximum temperature.
 
-Total amount of water needed: `1.748 mm`
+Total amount of water needed: `1.571 mm`
 
 ### [Watering needed today](today.txt) - `0.000 mm`
 
